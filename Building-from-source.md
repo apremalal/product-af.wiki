@@ -10,8 +10,11 @@ Add following environment parameter to avoid OutOfMemory issues in maven.
 
 NOTE : you could adjust the values according to your machine memory resources.
 
+#Checkout the source
+
 `git clone https://github.com/wso2/product-af.git`
 
+#Building the project
 `cd product-af`
 
 `mvn clean install`
